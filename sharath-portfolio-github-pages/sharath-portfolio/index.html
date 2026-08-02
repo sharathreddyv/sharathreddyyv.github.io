@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sharath — software engineer</title>
+<meta name="description" content="Software engineer. Machine learning, agentic workflows, data pipelines and the interfaces on top of them. I like taking prototypes the rest of the way to production." />
+<meta name="author" content="Sharath" />
+<meta property="og:title" content="Sharath — software engineer" />
+<meta property="og:description" content="ML, agentic workflows, data pipelines, and the interfaces on top of them." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#E7E9E3" />
+<meta name="color-scheme" content="light" />
+<meta name="robots" content="index,follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500;700&family=Karla:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231D4E5B'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='58' font-weight='700' fill='%23E7E9E3' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+<link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#top">Skip to content</a>
+<div class="cur-dot" id="cd" aria-hidden="true"></div>
+<div class="cur-ring" id="cr" aria-hidden="true"><span></span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="mark" href="#top">Sharath<em>.</em></a>
+    <nav aria-label="Primary navigation">
+      <a href="#interests" data-c="jump">what I'm into</a>
+      <a href="#problems" data-c="jump">problems</a>
+      <a href="#builder" data-c="jump">builder</a>
+      <a href="#toolkit" data-c="jump">toolkit</a>
+    </nav>
+    <a class="nav-mail" href="#contact" data-c="say hi">Say hello</a>
+  </div>
+</header>
+
+<main id="top" tabindex="-1">
+
+<!-- ─────────────── HERO ─────────────── -->
+<section class="hero">
+  <div class="wrap">
+    <p class="hi"><i></i> Currently building at Dreamline AI · North Carolina</p>
+    <h1>
+      <span class="m"><span>Hey, I'm</span></span>
+      <span class="m"><span class="mark-under">Sharath<svg viewBox="0 0 300 12" preserveAspectRatio="none"><path d="M3 8C60 3 130 2 190 5c40 2 70 3 107 1"/></svg></span></span>
+    </h1>
+
+    <p class="intro">
+      I build software — mostly <b>machine learning and AI systems</b>, the workflows that
+      orchestrate them, and the data underneath. What I actually enjoy is the unglamorous part:
+      taking something that works in a notebook and getting it <b>ready for production</b>.
+    </p>
+    <p class="intro-2">
+      Prototypes are easy. Making one survive real users, bad data, edge cases and a Friday
+      deploy is the interesting problem, and it's the one I keep choosing. Right now I'm most
+      curious about agentic systems — where the model decides what to do next and you still need
+      the thing to be predictable.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn fill" href="#contact" data-c="write">Say hello</a>
+      <button class="btn ghost" data-ask data-c="ask me">Ask my assistant</button>
+      <a class="btn ghost" href="https://leetcode.com/u/vsharathreddy8/" target="_blank" rel="noopener" data-c="open">LeetCode</a>
+    </div>
+
+    <dl class="short">
+      <dt>now</dt><dd><b>Dreamline AI</b> — full stack engineer, clean-energy platform (2025 →)</dd>
+      <dt>before</dt><dd><b>Accenture</b> — data engineer, health operations reporting (2021 – 2023)</dd>
+      <dt>studied</dt><dd><b>M.S. Computer Science</b>, UMKC · B.Tech CS, JNTU Hyderabad</dd>
+      <dt>open to</dt><dd>full-stack, ML and AI engineering roles — full-time or contract</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ─────────────── INTERESTS ─────────────── -->
+<section id="interests">
+  <div class="wrap">
+    <p class="label" data-r>what I'm into</p>
+    <h2 data-r>The problems I go looking for</h2>
+    <p class="lead" data-r>Not a skills matrix. These are the four things that make me open the laptop on a Sunday.</p>
+
+    <div class="int-grid">
+      <div class="int" data-r>
+        <h3><i>01 / machine learning</i>Models that have to behave</h3>
+        <p>Training something is one afternoon. Making it reliable when the inputs are messy, the
+        latency budget is real and someone is watching the output — that's the part I want more of.
+        Integration, evaluation, failure modes, the boring guardrails.</p>
+      </div>
+      <div class="int" data-r>
+        <h3><i>02 / agentic systems</i>Letting a model decide, carefully</h3>
+        <p>Tool calling, routing, confidence thresholds, knowing when to loop back instead of
+        answering. I built a whole workflow engine to understand this properly — it's below.</p>
+      </div>
+      <div class="int" data-r>
+        <h3><i>03 / data that must be right</i>Pipelines, lineage, trust</h3>
+        <p>Two years of ETL taught me that a wrong number in a dashboard costs more than a slow one.
+        I care about traceability: someone should be able to follow a figure back to its source
+        without asking an engineer.</p>
+      </div>
+      <div class="int" data-r>
+        <h3><i>04 / the surface</i>Interfaces people actually use</h3>
+        <p>Loading states, empty states, the error nobody designed. The gap between "the API works"
+        and "the user got what they needed" is where most of the real work hides.</p>
+      </div>
+    </div>
+
+    <p class="note" data-r style="margin-top:34px; max-width:56ch">
+      Learning right now: evaluation harnesses for LLM apps, and how to keep an agent's behaviour
+      stable across model upgrades. Ask me again in a month and this line will have changed.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── PROBLEMS ─────────────── -->
+<section id="problems">
+  <div class="wrap">
+    <p class="label" data-r>selected problems</p>
+    <h2 data-r>Four things that were broken</h2>
+    <p class="lead" data-r>Job titles don't tell you much. These do — what was wrong, what I did about it, and what changed. Open one.</p>
+
+    <div data-r>
+      <!-- P1 -->
+      <article class="prob open">
+        <button class="prob-head" data-c="open">
+          <span class="n">01</span>
+          <span>
+            <h3>Twelve screens had quietly drifted away from the design</h3>
+            <p>Dreamline AI · contractor module</p>
+          </span>
+          <span class="chev">+</span>
+        </button>
+        <div class="prob-body"><div class="prob-inner"><div class="prob-pad">
+          <div class="tabs">
+            <button class="on" data-p="0">The problem</button>
+            <button data-p="1">What I did</button>
+            <button data-p="2">What changed</button>
+          </div>
+          <div class="pane on">
+            <p>The contractor module had been built by several people over several months. Nobody
+            had compared it back to Figma in a while, so spacing, component variants, states and
+            copy had all drifted. Bugs arrived one at a time, got patched one at a time, and the
+            drift kept growing.</p>
+            <p>Nobody owned it, because it wasn't anyone's ticket.</p>
+          </div>
+          <div class="pane">
+            <p>Went screen by screen against the designs and wrote it down properly — issue, type,
+            Figma frame reference, severity, and who originally built it. That last column mattered:
+            it turned a list of complaints into something a team could act on without anyone feeling
+            ambushed.</p>
+            <p>Got the document reviewed and signed off before touching code, then fixed everything in
+            one branch grouped by screen and severity, so review was one coherent read instead of
+            forty small ones.</p>
+          </div>
+          <div class="pane">
+            <p>Forty issues closed and verified across desktop, tablet and mobile, with no regressions
+            in the screens that already worked. The audit document outlived the task — it became the
+            reference the team checked new work against.</p>
+            <span class="out">40 issues · 12 screens · one PR</span>
+          </div>
+        </div></div></div>
+      </article>
+
+      <!-- P2 -->
+      <article class="prob">
+        <button class="prob-head" data-c="open">
+          <span class="n">02</span>
+          <span>
+            <h3>Booking an assessment meant fighting a hand-rolled calendar</h3>
+            <p>Dreamline AI · scheduling</p>
+          </span>
+          <span class="chev">+</span>
+        </button>
+        <div class="prob-body"><div class="prob-inner"><div class="prob-pad">
+          <div class="tabs">
+            <button class="on" data-p="0">The problem</button>
+            <button data-p="1">What I did</button>
+            <button data-p="2">What changed</button>
+          </div>
+          <div class="pane on">
+            <p>Contractors booked assessments through a basic in-house calendar that didn't really
+            handle timezones, rescheduling or cancellation. Every one of those cases became a support
+            message instead of a click.</p>
+          </div>
+          <div class="pane">
+            <p>Read the Calendly docs properly before writing anything, and compared the embed against
+            the API. The embed won — less surface area to maintain, and it already solved timezones
+            correctly, which was the actual bug.</p>
+            <p>Wired postMessage events into Supabase so a booking, reschedule or cancellation
+            persisted on our side too. Then went hunting for the ugly cases: no availability at all,
+            a reload right after booking, and a z-index overlap that only showed up on one viewport.</p>
+          </div>
+          <div class="pane">
+            <p>Shipped and merged. I wrote a short reuse guide — props, URL config, the Supabase write,
+            the deployment checklist — so the next person putting scheduling on a different page
+            didn't have to rediscover any of it.</p>
+            <span class="out">timezones handled · reusable on other pages</span>
+          </div>
+        </div></div></div>
+      </article>
+
+      <!-- P3 -->
+      <article class="prob">
+        <button class="prob-head" data-c="open">
+          <span class="n">03</span>
+          <span>
+            <h3>Every contractor could see every other contractor's projects</h3>
+            <p>Dreamline AI · production bug</p>
+          </span>
+          <span class="chev">+</span>
+        </button>
+        <div class="prob-body"><div class="prob-inner"><div class="prob-pad">
+          <div class="tabs">
+            <button class="on" data-p="0">The problem</button>
+            <button data-p="1">What I did</button>
+            <button data-p="2">What changed</button>
+          </div>
+          <div class="pane on">
+            <p>A dashboard query was missing its contractor-ID filter. It didn't look like a bug — the
+            page loaded, the data rendered, nothing errored. It just showed the wrong people's work
+            to the wrong people.</p>
+            <p>The kind of thing that gets reported as "the dashboard looks weird".</p>
+          </div>
+          <div class="pane">
+            <p>Reproduced it with multiple accounts first, because a report that vague can mean five
+            different things. Traced it from the rendered list back to the query, found the missing
+            filter, added it, and re-tested with several contractor accounts to confirm scoping was
+            actually correct rather than accidentally correct.</p>
+            <p>Shipped as a hotfix and verified after merge.</p>
+          </div>
+          <div class="pane">
+            <p>Fixed the same day it was understood. It also changed how I read the rest of the data
+            layer — I started checking where filters live rather than assuming a query is scoped
+            because the UI looks right.</p>
+            <span class="out">correct scoping confirmed across accounts</span>
+          </div>
+        </div></div></div>
+      </article>
+
+      <!-- P4 -->
+      <article class="prob">
+        <button class="prob-head" data-c="open">
+          <span class="n">04</span>
+          <span>
+            <h3>Reports took minutes, and analysts rebuilt them by hand every week</h3>
+            <p>Accenture · health operations reporting</p>
+          </span>
+          <span class="chev">+</span>
+        </button>
+        <div class="prob-body"><div class="prob-inner"><div class="prob-pad">
+          <div class="tabs">
+            <button class="on" data-p="0">The problem</button>
+            <button data-p="1">What I did</button>
+            <button data-p="2">What changed</button>
+          </div>
+          <div class="pane on">
+            <p>Millions of operational records a month landing in Redshift, feeding dashboards that
+            took minutes to answer a question. Meanwhile analysts were preparing the same inputs by
+            hand in spreadsheets every week, and when a number looked wrong, nobody could explain
+            where it came from.</p>
+          </div>
+          <div class="pane">
+            <p>Rewrote the worst queries with CTEs and window functions and tuned sort keys so
+            Redshift stopped scanning what it didn't need. Split twenty-plus transformations into
+            versioned dbt models, which meant a source change broke one model instead of the whole
+            report.</p>
+            <p>Replaced the manual prep with Python validation scripts and reusable Alteryx workflows,
+            then documented the transformation rules so a figure could be traced to its source
+            without an engineer in the loop.</p>
+          </div>
+          <div class="pane">
+            <p>Query times went from minutes to under ten seconds. Analysts got several hours a week
+            back. And the lineage documentation quietly removed a whole category of "can you check
+            this number" escalations.</p>
+            <span class="out">minutes → &lt;10s · 20+ dbt models · 10+ pipelines</span>
+          </div>
+        </div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── BUILDER ─────────────── -->
+<section id="builder">
+  <div class="wrap">
+    <p class="label" data-r>side project</p>
+    <h2 data-r>I built a workflow engine to understand agents</h2>
+    <p class="lead" data-r>
+      Reading about tool calling and decision routing only got me so far. So I built the thing:
+      a visual editor where you drag nodes onto a canvas, wire them into a graph, and run it.
+      Click through the nodes below — each one taught me something different.
+    </p>
+
+    <div class="case" data-r>
+      <div class="case-top">
+        <div>
+          <p class="kind">Next.js · TypeScript · Prisma · SQLite</p>
+          <h3>Mini AI Workflow Builder</h3>
+        </div>
+      </div>
+      <p>
+        Five node types, five built-in tools, four engine options — including a keyless local
+        engine, because I wanted it to run for anyone who cloned it without handing over an API key
+        first. Every edit takes a snapshot, so you can restore any earlier version of a graph.
+      </p>
+
+      <div class="graph">
+        <div>
+          <div class="rail-head">
+            <span>execution graph</span>
+            <button class="run" id="run" type="button" data-c="run">▶ walk through</button>
+          </div>
+          <div class="rail">
+            <button class="nd on" data-n="0" data-c="look"><i>IN</i><span><b>Input</b><small>where the request lands</small></span></button>
+            <button class="nd" data-n="1" data-c="look"><i>SYS</i><span><b>System Prompt</b><small>role + tool registry</small></span></button>
+            <button class="nd" data-n="2" data-c="look"><i>TOOL</i><span><b>Tool</b><small>search · math · email · summarise</small></span></button>
+            <button class="nd" data-n="3" data-c="look"><i>ROUTE</i><span><b>Decision Router</b><small>branch on confidence</small></span></button>
+            <button class="nd" data-n="4" data-c="look"><i>OUT</i><span><b>Output Synthesizer</b><small>final answer</small></span></button>
+          </div>
+        </div>
+
+        <div class="detail" id="detail"></div>
+      </div>
+
+      <div class="case-foot">
+        <span class="pill">5 node types</span>
+        <span class="pill">5 built-in tools</span>
+        <span class="pill">4 engines, 1 keyless</span>
+        <span class="pill">snapshot versioning</span>
+        <span class="pill">runs in Docker</span>
+      </div>
+    </div>
+
+    <p class="note" data-r style="margin-top:28px; max-width:58ch">
+      The thing I didn't expect: most of the difficulty wasn't the model. It was deciding what
+      happens when a tool fails halfway through a run, and making that visible instead of silent.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── TOOLKIT ─────────────── -->
+<section id="toolkit">
+  <div class="wrap">
+    <p class="label" data-r>toolkit</p>
+    <h2 data-r>What I actually use</h2>
+    <p class="lead" data-r>Grouped honestly — daily drivers, things I've shipped with, and things I'm still getting properly good at.</p>
+
+    <dl data-r>
+      <div class="kit"><dt>daily</dt><dd>
+        <span class="t">Python</span><span class="t">TypeScript</span><span class="t">React</span>
+        <span class="t">Next.js</span><span class="t">SQL</span><span class="t">Supabase</span>
+        <span class="t">Git</span><span class="t">Claude Code</span>
+      </dd></div>
+      <div class="kit"><dt>shipped with</dt><dd>
+        <span class="t">FastAPI</span><span class="t">Django</span><span class="t">Flask</span>
+        <span class="t">SQLAlchemy</span><span class="t">Pytest</span><span class="t">Tailwind</span>
+        <span class="t">PostgreSQL</span><span class="t">Redshift</span><span class="t">dbt</span>
+        <span class="t">Alteryx</span><span class="t">Spotfire</span><span class="t">Pandas</span>
+        <span class="t">NumPy</span><span class="t">Docker</span><span class="t">AWS</span>
+        <span class="t">Azure</span><span class="t">GitHub Actions</span>
+      </dd></div>
+      <div class="kit"><dt>ml &amp; ai</dt><dd>
+        <span class="t">scikit-learn</span><span class="t">LLM APIs</span><span class="t">OpenAI</span>
+        <span class="t">Gemini</span><span class="t">Groq</span><span class="t">tool calling</span>
+        <span class="t">SSE streaming</span><span class="t">prompt evaluation</span>
+      </dd></div>
+      <div class="kit"><dt>getting better at</dt><dd>
+        <span class="t">eval harnesses</span><span class="t">vector search</span>
+        <span class="t">model observability</span><span class="t">system design at scale</span>
+      </dd></div>
+    </dl>
+
+    <p class="note" data-r style="margin-top:30px; max-width:56ch">
+      Certifications, if they're useful to you: Alteryx Foundation, TIBCO Certified Professional,
+      Oracle Certified Foundation Associate, and Duke's Java programming course.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── CONTACT ─────────────── -->
+<section id="contact">
+  <div class="wrap">
+    <p class="label" data-r>say hello</p>
+    <h2 data-r>Write me a note</h2>
+    <p class="lead" data-r>Fill in the blanks. It opens in your mail app, so nothing gets stored here — and you can edit it before it sends.</p>
+
+    <div class="letter" data-r>
+      Hi Sharath — I'm
+      <input class="blank" id="fName" type="text" placeholder="your name" aria-label="Your name" autocomplete="name" data-c="type" />
+      from
+      <input class="blank" id="fOrg" type="text" placeholder="company" aria-label="Company or organization" autocomplete="organization" data-c="type" />.
+      I'd like to talk about
+      <select class="blank" id="fWhy" aria-label="Reason for contacting Sharath" data-c="pick">
+        <option>a role on my team</option>
+        <option>some contract work</option>
+        <option>something you built</option>
+        <option>something else entirely</option>
+      </select>.
+      You can reach me at
+      <input class="blank wide" id="fBack" type="text" placeholder="email or phone" aria-label="Your email or phone" autocomplete="email" data-c="type" />.
+      <textarea id="fMsg" aria-label="Additional context" placeholder="A couple of lines of context — what you're building, or what you'd want me working on." data-c="type"></textarea>
+      <span class="sig">— sent from sharath's site</span>
+
+      <div class="letter-foot">
+        <button class="send" id="fSend" type="button" data-c="send">Send this note</button>
+        <span class="sent" id="fSent" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <p class="note" data-r style="margin-top:26px; max-width:58ch">
+      My phone number isn't on this page on purpose — I'd rather know who I'm talking to first.
+      Mention it in your note and I'll send it straight back.
+    </p>
+
+    <div class="aside" data-r>
+      <a href="mailto:vsharathreddy8@gmail.com" data-c="mail">vsharathreddy8@gmail.com</a>
+      <a href="https://leetcode.com/u/vsharathreddy8/" target="_blank" rel="noopener" data-c="open">leetcode</a>
+      <a href="https://github.com/sharathreddyyv" target="_blank" rel="noopener" data-c="open">github</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sharath · North Carolina · <span id="yr"></span></span>
+  </div>
+</footer>
+
+<button class="fab" id="fab" type="button" data-c="ask me" aria-haspopup="dialog" aria-controls="ask" aria-expanded="false"><i aria-hidden="true"></i> Ask about me</button>
+
+<div class="ask" id="ask" role="dialog" aria-modal="true" aria-labelledby="askTitle" hidden>
+  <div class="ask-head">
+    <div class="av">S</div>
+    <div>
+      <b id="askTitle">Ask about Sharath</b>
+      <small>answers written by him, not a live model</small>
+    </div>
+    <button class="x" id="askX" type="button" aria-label="Close assistant" data-c="close">✕</button>
+  </div>
+  <div class="thread" id="thread" role="log" aria-live="polite" aria-relevant="additions text"></div>
+  <div class="chips" id="chips" aria-label="Suggested questions"></div>
+  <form class="ask-foot" id="askForm" autocomplete="off">
+    <input id="askIn" type="text" autocomplete="off" placeholder="Ask about his work, stack, projects…" aria-label="Ask a question" data-c="type" />
+    <button class="go" type="submit" aria-label="Send" data-c="send">↑</button>
+  </form>
+</div>
+
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
